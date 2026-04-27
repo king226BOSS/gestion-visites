@@ -1,0 +1,33 @@
+# Fichiers de base de données
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+logs/
+
+# Fichiers temporaires
+*.tmp
+*.temp
+
+# Dumps de base de données
+*.sql
+dumps/
+
+# Configuration sensible
+config.php
+.env
+.htaccess
+
+# Dossiers système
+node_modules/
+vendor/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
